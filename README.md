@@ -1,6 +1,6 @@
 # Iron Man x Doctor Doom: a two-shot snow film in Blender and Houdini
 
-A 20-second film (490 frames, 1920x804, 24 fps), directed by Edward and built in one long conversation with Claude Opus 5.6. No AI video model was used: it is all real 3D, simulated in Houdini, rendered in Blender, graded in After Effects.
+A 20-second film (490 frames, 1920x804, 24 fps), directed by Jack Spiluttini and built in one long conversation with Claude Opus 5.6. No AI video model was used: it is all real 3D, simulated in Houdini, rendered in Blender, graded in After Effects.
 
 Shared so people can open it up and learn how it was made. [`CLAUDE.md`](CLAUDE.md) tells the whole story, including what went wrong.
 
