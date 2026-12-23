@@ -2,54 +2,56 @@
 
 A 20-second film (490 frames, 1920x804, 24 fps), directed by Edward and built in one long conversation with Claude Opus 5.6. No AI video model was used: it is all real 3D, simulated in Houdini, rendered in Blender, graded in After Effects.
 
-Shared so people can open it up and learn how it was made. `CLAUDE.md` tells the whole story, including what went wrong.
+Shared so people can open it up and learn how it was made. [`CLAUDE.md`](CLAUDE.md) tells the whole story, including what went wrong.
 
-## Open it
+## How to open the scenes
 
-The Blender files are several gigabytes, so they are not stored on this page. **Download link: coming soon.**
+**You need** [Blender 5.0 or newer](https://www.blender.org/download/) and about 15 GB of free space. A graphics card with 8 GB of memory was used to make it.
 
-1. You need **Blender 5.0 or newer** and about 12 GB of free space.
-2. Download the package and unzip all of it, not just the `.blend`.
-3. Open `Shot_1/IronMan_Shot1_Landing.blend` or `Shot_2/IronMan_Shot2_Reveal.blend`.
+1. Go to [**Releases**](https://github.com/edwardrich405-collab/iron-man-doom-snow-film/releases/latest) and download **every part** of the shot you want.
+2. Unzip all the parts into the same folder. They merge into one folder called `IronMan_Snow_Film`.
+3. In Blender, choose **File > Open** and pick:
+   - `Shot_1/IronMan_Shot1_Landing.blend` for the landing (frames 1-298)
+   - `Shot_2/IronMan_Shot2_Reveal.blend` for the reveal (frames 299-490)
+4. Press **Numpad 0** to look through the film camera, then drag the timeline.
+5. Stay in **Solid** view while you explore. The scenes are heavy.
 
-Keep each `caches` folder next to its `.blend`. The textures are packed inside the `.blend`; the simulations load from `caches`.
+**To render a picture:** turn on your graphics card under *Edit > Preferences > System*, go to a frame, and press **F12**. For a quick test, set the resolution to 25% and the samples to 16.
 
-| | Shot 1: the landing | Shot 2: the reveal |
-|---|---|---|
-| Frames | 1-298 | 299-490 |
-| Simulated | landing snow, powder, thrusters, ship fire, cape, flag, tent, snow on him | main ship fire, smoke columns, cape, tent, snow on him |
-| Renderer | Cycles | Cycles |
+**If something goes wrong**
 
-- The scenes are heavy. Stay in Solid view while you look around.
-- To render a quick still, lower the resolution to 25% and the samples to 16.
-- The volumetric fog is the slowest part. Hide the `Volumetric_Fog` collection for fast tests.
+| Problem | Fix |
+|---|---|
+| Smoke, fire, snow or the cape is missing | The `caches` folder must sit right next to the `.blend`. Check that you unzipped every part |
+| Blender is slow or runs out of memory | Stay in Solid view and close other programs |
+| Rendering takes forever | The fog is the slowest part. Turn off the `Volumetric_Fog` collection for tests |
 
-## What is different from the film
+**What is different from the film:** smoke, fire, powder and spray are stored at half resolution, because the originals are 32 GB. Leftovers that were hidden from the render were removed. The After Effects grade and the sound are not included.
 
-- Smoke, fire, powder and spray are stored at half resolution, so the download is a fraction of the original 32 GB. They look slightly softer up close.
-- Hidden leftovers that never appear in the film were removed.
-- The After Effects grade and the sound are not included.
+## Assets and credits
 
-## Please do not reuse this
-
-This is here to learn from. **Do not reuse the scene, the models, the textures or the simulations in other work, and do not sell or re-upload them.** Most of the models belong to other people, listed below, and their own licenses always apply. To use one, get it from its author.
-
-The license for the original parts of this project (scene, animation, cape, simulations) has not been decided yet. Until it is, all rights are reserved.
-
-Iron Man and Doctor Doom belong to Marvel. This is an unofficial fan project, not connected to or approved by Marvel or Disney.
-
-## Credits
+**This project contains Quixel Megascans assets from Fab, and models by the artists below.** Thank you to all of them.
 
 | Asset | Author | Source | License |
 |---|---|---|---|
-| [Iron-Man Mark 85 \| Rigged](https://sketchfab.com/3d-models/iron-man-mark-85-rigged-dde1085c464d4f8da259fe6669ae4dd2) (recolored, animation and cape added) | 9A Films / Nihar Arora | Sketchfab | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Snow, ice, cliff, rock, shrub, trench, sandbag, crate and blood scans | **Quixel Megascans** | [Fab](https://www.fab.com/sellers/Quixel%20Megascans) | Fab Standard License |
+| [Iron-Man Mark 85 \| Rigged](https://sketchfab.com/3d-models/iron-man-mark-85-rigged-dde1085c464d4f8da259fe6669ae4dd2) | 9A Films / Nihar Arora | Sketchfab | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Hervarar Dropship | cybeck | Fab | CC BY |
+| Sci-fi shuttle | gazda.hrco | Fab | CC BY |
 | Drop Ship or light attack, mars defense force | marsmotion | Fab | CC BY |
-| Sci-fi shuttle, Hervarar Dropship, Spaceship 4 | *to confirm* | Fab | CC BY |
-| Arctic Military Soldier | PKO Studio | Fab | *to confirm* |
-| FSB Operator | SpatialNeglect | Fab | *to confirm* |
-| M4 rifle, hard case, ammo boxes | *to confirm* | Fab | *to confirm* |
-| Snow, ice, cliff, rock, trench and sandbag scans | Quixel Megascans | Fab | Fab Standard License |
-| Rough linen and hessian fabric | Poly Haven | polyhaven.com | CC0 |
-| Mountain heights (Teton Range) | USGS | usgs.gov | *to confirm* |
+| FSB Operator | SpatialNeglect | Fab | CC BY |
+| Arctic Military Soldier | PKO Studio | Fab | Fab Standard License |
+| FREE M4 Assault Rifle | EmKay | Fab | Fab Standard License |
+| Military Hard Case | Alpen wolf | Fab | Fab Standard License |
+| Military Ammo Box | Sindre | Fab | Fab Standard License |
+| Rough linen and hessian fabric | Poly Haven | [polyhaven.com](https://polyhaven.com) | CC0 |
+| Teton Range heights | USGS | usgs.gov | Public data |
 
-The ships and soldiers were changed for the film: posed, dirtied, damaged and covered in snow.
+The models were changed for the film: recolored, posed, damaged, dirtied and covered in snow.
+
+**Please respect their work**
+
+- Do not sell or re-upload any of these assets, or pass them off as your own. They stay under their authors' licenses. If you want one for your own work, get it from its author; they were all free when this was made.
+- Do not reuse the scene itself (layout, animation, cape, simulations) in other work. Open it, take it apart, learn from it.
+
+Iron Man and Doctor Doom belong to Marvel. This is an unofficial fan project, not connected to or approved by Marvel or Disney.
