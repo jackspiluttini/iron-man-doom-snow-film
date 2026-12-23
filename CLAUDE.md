@@ -1,6 +1,6 @@
 # CLAUDE.md: how this film was made
 
-Context for anyone, or any Claude session, continuing or studying this project. It condenses one conversation between Edward (director) and Claude Opus 5.6 (building), 21-23 December 2026: about 170 messages from Edward and over 3,000 actions from Claude.
+Context for anyone, or any Claude session, continuing or studying this project. It condenses one conversation between Jack Spiluttini (director) and Claude Opus 5.6 (building), 21-23 December 2026: about 170 messages from Jack and over 3,000 actions from Claude.
 
 ## The film
 
@@ -14,7 +14,7 @@ Iron Man merged with Doctor Doom: black and gold armor under a torn, hooded cape
 ## How the work went
 
 1. **A rigged model and a landing.** The first animation had backwards arms and gaps in the armor. It was rebuilt so the metal never bends.
-2. **Desert, then snow.** The first set was a desert. Edward stopped it: snow would be cooler. The desert was dropped.
+2. **Desert, then snow.** The first set was a desert. Jack stopped it: snow would be cooler. The desert was dropped.
 3. **A war landscape.** Shot 2 took the most rounds. It had no sense of scale until it was rebuilt at true size under a real mountain range, with forest as a ruler. Later it was made much simpler: him, the tent, and one grey ship as the focal point.
 4. **The flight.** Animated on its own first, from physics: flat flight, all jets off, palms as the brake, boots relight, hover, drop.
 5. **The cape.** Designed in its own file, then cloth-simulated in the same wind as everything else.
