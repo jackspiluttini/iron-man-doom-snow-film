@@ -8,7 +8,7 @@ Shared so people can open it up and learn how it was made. [`CLAUDE.md`](CLAUDE.
 
 **You need** [Blender 5.0 or newer](https://www.blender.org/download/) and about 15 GB of free space. A graphics card with 8 GB of memory was used to make it.
 
-1. Go to [**Releases**](https://github.com/edwardrich405-collab/iron-man-doom-snow-film/releases/latest) and download **every part** of the shot you want.
+1. Go to [**Releases**](https://github.com/jackspiluttini/iron-man-doom-snow-film/releases/latest) and download **every part** of the shot you want.
 2. Unzip all the parts into the same folder. They merge into one folder called `IronMan_Snow_Film`.
 3. In Blender, choose **File > Open** and pick:
    - `Shot_1/IronMan_Shot1_Landing.blend` for the landing (frames 1-298)
